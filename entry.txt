@@ -1,0 +1,1 @@
+Hire me: I read the error message before retrying — your other applicants are still looping on the same failed call.
